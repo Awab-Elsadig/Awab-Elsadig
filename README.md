@@ -1,6 +1,6 @@
 # Hi, I’m Awab Elsadig 👋
 
-I’m a full-stack developer, co-founder of Study Services, and final-year Electrical Communications & Electronics Engineering student at Alexandria University. I build public websites and the tools teams use to run things behind the scenes.
+I’m a full-stack developer in Alexandria, Egypt, co-founder of Study Services, and a final-year Electrical Communications & Electronics Engineering student at Alexandria University. I build public websites and the tools teams use to run things behind the scenes.
 
 [Portfolio](https://awaab.dev) · [LinkedIn](https://www.linkedin.com/in/awab-elsadig/)
 
