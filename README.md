@@ -34,6 +34,14 @@ Our graduation project. I worked on the React instructor dashboard, including th
 ### [ASE Event Ticketing](https://awaab.dev/projects/ase-ticketing)
 I replaced a Google Form and manual tracking with a ticketing portal that handled 79 registrations and around 60 paid confirmations. The team used it to verify payments, issue tickets, and scan QR codes on event day.
 
+## 🧰 Tools I built
+
+### [BandHop](https://github.com/Awab-Elsadig/BandHop)
+A Windows app that shows the 2.4, 5 and 6 GHz bands behind a Wi-Fi name and lets me switch between them, even when the router gives them all the same name.
+
+### [FocusDock](https://github.com/Awab-Elsadig/FocusDock)
+A small always-on-top task list for Windows. It syncs both ways with Awabio, the personal workspace app I built.
+
 ## 📫 Let’s connect
 
 [Portfolio](https://awaab.dev) · [LinkedIn](https://www.linkedin.com/in/awab-elsadig/) · [Email](mailto:elsadigawab@gmail.com)
